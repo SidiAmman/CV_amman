@@ -4,10 +4,10 @@
 ## Sommaire
 - [CV Amman RIFFAY](#cv-amman-riffay)
   - [Sommaire](#sommaire)
-    - [IDENTITE](#identite)
-    - [Formations et Diplômes](#formations-et-diplômes)
-    - [Expérience professionnelle](#expérience-professionnelle)
-    - [Centres d'intérêts](#centres-dintérêts)
+  - [Formations et Diplômes](#formations-et-diplômes)
+  - [Expérience professionnelle](#expérience-professionnelle)
+  - [Centres d'intérêts](#centres-dintérêts)
+
 **Nom** : RIFFAY
 
   **Prénom : Amman**
@@ -15,10 +15,12 @@
   **:07 avril**
 
   **:9874561**
+
   **:lameskikis@gmail.com**
+  
   **:Permis A et B**
 
-  ### Formations et Diplômes
+## Formations et Diplômes
   ---
  **2025** : bts sio(Tarbes 65)
 
@@ -26,11 +28,11 @@
 
  **2022** : brevet (mayotte 976)
 
- ### Expérience professionnelle
+## Expérience professionnelle
  
  **2023:Vendeur chez ZARA**
 
- ### Centres d'intérêts
+## Centres d'intérêts
 
  * Musique
  * Sport
